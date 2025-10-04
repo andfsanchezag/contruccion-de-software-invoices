@@ -1,0 +1,20 @@
+{
+  "name": "invoices-api",
+  "version": "1.0.0",
+  "description": "API de facturas con Node.js, Express, Sequelize y arquitectura hexagonal",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sequelize": "^6.32.1",
+    "mysql2": "^3.9.4",
+    "dotenv": "^16.4.5",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

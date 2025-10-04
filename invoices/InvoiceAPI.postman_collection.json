@@ -1,0 +1,60 @@
+{
+  "info": {
+    "name": "Invoice API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Invoice",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"petId\": \"PET123\",\n  \"ownerId\": \"123456789\",\n  \"orderId\": \"ORD001\",\n  \"productName\": \"Antibiotic\",\n  \"value\": 150.5,\n  \"quantity\": 2,\n  \"date\": \"2025-10-03\"\n}"
+        },
+        "url": { "raw": "http://localhost:3000/invoices", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["invoices"] }
+      }
+    },
+    {
+      "name": "Update Invoice",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"productName\": \"Antibiotic Updated\",\n  \"value\": 175.0,\n  \"quantity\": 3\n}"
+        },
+        "url": { "raw": "http://localhost:3000/invoices/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["invoices", "1"] }
+      }
+    },
+    {
+      "name": "Get All Invoices",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/invoices", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["invoices"] }
+      }
+    },
+    {
+      "name": "Get Invoices by Order ID",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/invoices/order/ORD001", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["invoices", "order", "ORD001"] }
+      }
+    },
+    {
+      "name": "Get Invoices by Owner ID",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/invoices/owner/123456789", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["invoices", "owner", "123456789"] }
+      }
+    },
+    {
+      "name": "Get Invoices by Pet ID",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/invoices/pet/PET123", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["invoices", "pet", "PET123"] }
+      }
+    }
+  ]
+}
